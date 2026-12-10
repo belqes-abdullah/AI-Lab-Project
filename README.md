@@ -55,6 +55,23 @@ It calculates distances between cities using Euclidean distance and displays the
 
 The application supports selecting between 3 and 9 cities.
 
+## Application Screenshots
+
+### Main Menu
+![Main Menu](screenshots/main-menu.png)
+
+### Search Algorithms
+![Search Algorithms](screenshots/search-algorithms.png)
+
+### Eight Puzzle
+![Eight Puzzle](screenshots/eight-puzzle.png)
+
+### Tower of Hanoi
+![Tower of Hanoi](screenshots/tower-of-hanoi.png)
+
+### Traveling Salesman Problem (TSP)
+![TSP](screenshots/tsp.png)
+
 ## Technologies Used
 
 - **Python:** Main programming language.
@@ -77,6 +94,13 @@ AI-Lab-Project/
 ├── Course_Materials/
 │   ├── Codes/
 │   └── AI_Labs.pdf
+│
+├── screenshots/
+│   ├── main-menu.png
+│   ├── search-algorithms.png
+│   ├── eight-puzzle.png
+│   ├── tower-of-hanoi.png
+│   └── tsp.png
 │
 └── README.md
 ```
